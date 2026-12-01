@@ -2,6 +2,8 @@
 
 our pipeline take the unidentified medoid spectra of MassIVE dataset MSV000088598, run Casanovo on it, filter the predictions, splits them per dataset, removes human peptides and assigns the rest to taxa with Unipept.
 
+Based on the foreign peptides we found we also built modular contaminant database that can be added to standard peptide identification pipelines (see [contaminant library](#contaminant-library)).
+
 | Step | Spectra or peptides |
 |------|---------------------|
 | medoid spectra in MSV000088598 | 44,697,225 |
@@ -24,6 +26,7 @@ all results cover 216 public human proteomics datasets.
 | `filtered_tsv(No_Human)/` | peptides left after removing the human ones |
 | `unipept_results/` | taxonomic assignments |
 | `terminus/` | N- and C-terminal residue analysis |
+| `contaminant_library/` | modular contaminant FASTA library built from proteins found in our study |
 
 ## pipeline (Codes/)
 
@@ -80,6 +83,29 @@ extract metadata from the papers of the 216 datasets, using DocETL agents& it is
 4. **[merge_and_generate_ann.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Text_mining_pipeline/merge_and_generate_ann.py)** merge the seven outputs per paper and writes the final annotation table.
 
 input text goes in `Papers_text/` & output goes in `Text_mining_results/`.
+
+## contaminant library
+
+Widely used contaminant databases such as cRAP miss many of the foreign peptides we found, especially immunoprecipitation reagents, Mesomycoplasma and yeast. To close these gaps we built a modular contaminant library from the proteins found in this study. Human proteins are not included. 
+
+The library is in `contaminant_library/`:
+
+| Folder | Content |
+|--------|---------|
+| `Cell culture/` | FBS proteins, Matrigel (mouse extracellular matrix) components |
+| `Immunoprecipitation/` | mouse, rabbit and bovine antibodies, protein A, streptavidin, NeutrAvidin |
+| `Enzymes/` | digestion enzymes and other enzymes (LysC, SspA, Serratia nuclease) |
+| `Environmental_contamination/` | Mesomycoplasma, yeast, Streptococcus, pet dander, lab environment proteins |
+| `Other/` | other bovine, chicken, rabbit, rodent and Poaceae proteins |
+| `All/` | `Complete_contaminant_list.fasta`, all modules combined |
+| `contaminant_labels.tsv` | category, reason and source file for every accession (for reference) |
+
+**how to use it**
+
+- add `All/Complete_contaminant_list.fasta` to your search database to use the full library or
+- pick only the modules that fit your protocol, e.g. the Mesomycoplasma file for cell culture data or the mouse antibody files only if you did immunoprecipitation.
+
+The headers use the `Cont_` accession prefix and carry `CONTAM_CAT=` and `CONTAM_REASON=` tags, so contaminant hits are easy to recognize and filter after the search. The library can be extended with custom sequences specific to your protocol.
 
 ## data
 
