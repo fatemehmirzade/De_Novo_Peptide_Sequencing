@@ -102,8 +102,8 @@ The library is in `contaminant_library/`:
 
 **how to use it**
 
-- add `All/Complete_contaminant_list.fasta` to your search database to use the full library or
-- pick only the modules that fit your protocol, e.g. the Mesomycoplasma file for cell culture data or the mouse antibody files only if you did immunoprecipitation.
+add `All/Complete_contaminant_list.fasta` to your search database to use the full library or
+pick only the modules that fit your protocol, e.g. the Mesomycoplasma file for cell culture data or the mouse antibody files only if you did immunoprecipitation.
 
 The headers use the `Cont_` accession prefix and carry `CONTAM_CAT=` and `CONTAM_REASON=` tags, so contaminant hits are easy to recognize and filter after the search. The library can be extended with custom sequences specific to your protocol.
 
