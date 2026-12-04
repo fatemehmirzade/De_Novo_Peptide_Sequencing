@@ -1,0 +1,169 @@
+Dataset,Organism,MaterialType,EnrichmentMethod
+MSV000078777,human,cell,streptavidin sepharose
+MSV000078831,Homo sapiens,cell,"alkyne resin-based isolation of l -azidohomoalanine (AHA)-labeled proteins, Click-iT Protein Enrichment Kit, BONCAT"
+MSV000078911,human,cell,Membrane proteins were enriched
+MSV000078985,human,tissue,
+MSV000079014,Homo sapiens,cell,"K-ε-GG enrichment, anti-K-ε-GG antibody, immunoaffinity purification"
+MSV000079097,Homo sapiens,cell,"anti-K-ε-GG antibody, K-ε-GG enrichment"
+MSV000079399,Homo sapiens,cell,"affinity purification-mass spectrometry (AP-MS), co-immunoprecipitation (co-IP), immunopurified"
+MSV000079514,human,cell;tissue,
+MSV000079525,Homo sapiens,cell,"immunoprecipitation, IP, immobilized anti-flag M2 beads"
+MSV000079526,human,cell,"affinity purification, AP, pulldown"
+MSV000079528,"Homo sapiens, Saccharomyces cerevisiae",cell,"titanium dioxide microspheres, TiO2 microspheres"
+MSV000079539,human,cell,"immunoaffinity purified HLA-I molecules, Sep-Pak tC18 (Waters, Milford, MA) cartridges, Silica C-18 column tips (Harvard Apparatus, Holliston, MA), C 18 based StageTip"
+MSV000079550,human,cell;tissue,"DNA pulldowns, on-bead digestion"
+MSV000079562,human,cell;tissue,PEGylation strategy
+MSV000079644,"mouse, human",cell;tissue,"active kinase enrichment methodology based on multidrug inhibitor beads, Multiplex inhibitor beads, MIB enrichment"
+MSV000079774,Homo sapiens,cell,
+MSV000079830,Homo sapiens,cell,
+MSV000079841,"Homo sapiens, Mus musculus",cell;tissue,
+MSV000079904,human,cell,
+MSV000079942,Homo sapiens,cell,C-18 spin columns
+MSV000079947,Homo sapiens,cell;tissue,
+MSV000079960,human,cell,proteins were precipitated from the supernatants using trichloroacetic acid
+MSV000079982,human,cell,160-nl enrichment column
+MSV000080048,human,cell,C-18 spin columns
+MSV000080049,human,cell,
+MSV000080056,human,cell;tissue,
+MSV000080059,human,cell,
+MSV000080062,human,tissue,"sequential extraction procedure, decellularization using 0.08% SDS and extraction of ECM proteins using 4 M guanidine hydrochloride (GuHCl)"
+MSV000080064,human,,filter-aided sample preparation (FASP)
+MSV000080065,human,cell;tissue,
+MSV000080085,human,cell,C-18 spin columns
+MSV000080198,Homo sapiens,cell,"GFP-Immunoprecipitation, Streptavidin Purification"
+MSV000080224,Homo sapiens,cell,
+MSV000080254,human,cell,
+MSV000080262,Homo Sapiens,cell,"differential centrifugation, filtration, ExoQuick exosome precipitation reagent"
+MSV000080263,human,other,"ultrafiltration, hydrophilic-lipophilic-balanced reversed-phase cartridge (Oasis HLB)"
+MSV000080265,human,cell,"serial RNA interactome capture, serIC, oligo(dT) dynabeads"
+MSV000080266,Homo sapiens,cell,differential ultracentrifugation
+MSV000080267,human,other,"Agilent Multiple Affinity Removal Spin Cartridge, ProteoPrep20 Plasma Immunodepletion Kit"
+MSV000080269,human,other,"immunoaffinity purified using the PTMScan® Ubiquitin Remnant Motif (K-ε-GG) Kit (#5562, Cell Signaling Technology)"
+MSV000080270,Homo sapiens,cell,"Phosphopeptide immunoprecipitation, phosphotyrosine-based phosphoproteomics"
+MSV000080274,Homo sapiens,cell,
+MSV000080275,human,other,
+MSV000080276,Homo sapiens,cell;tissue,
+MSV000080277,human,other,"ultracentrifugation, Sucrose cushion isolation"
+MSV000080278,human,cell,"differential centrifugation, ultracentrifugation"
+MSV000080280,Human,tissue,
+MSV000080281,Homo sapiens,cell,Immobilized streptavidin agarose resin
+MSV000080368,Homo sapiens,other,affinity purified on Dsg
+MSV000080517,human,tissue,"immunoaffinity purified, immunoaffinity purification"
+MSV000080544,"human, mouse",,
+MSV000080596,human,other,"depletion of the top 20 most abundant plasma proteins, Agilent Multiple Affinity Removal Spin Cartridge, ProteoPrep20 Plasma Immunodepletion Kit"
+MSV000080620,Human,tissue,
+MSV000080640,human,cell,
+MSV000080643,Homo sapiens,cell,ultracentrifugation
+MSV000080685,human,tissue,
+MSV000080688,Homo sapiens,cell,"magnetic isolation, magnetic labeling"
+MSV000080689,Homo sapiens,cell,
+MSV000080691,human,cell,"ubiquitylated peptides were enriched, phosphorylated tyrosine peptide enrichment, enriched for phosphorylated serine and threonine-containing peptides, titansphere chromatography, immunoprecipitated proteins"
+MSV000080692,human,tissue,"ultracentrifugation-electrostatic repulsion hydrophilic interaction chromatography (UC-ERLIC), ultracentrifugation"
+MSV000080694,Homo sapiens,cell,
+MSV000080695,Homo sapiens,cell,Immunoprecipitation
+MSV000080700,Homo sapiens,cell,FLAG affinity purification
+MSV000080701,human,cell,"TiO2 beads, immunoprecipitation with a mix of anti-P-Tyr antibodies"
+MSV000080702,human,cell,
+MSV000080703,,,
+MSV000080704,human,cell,"GFP-trap magnetic agarose beads, iPOND"
+MSV000080709,"human, mouse, zebrafish, Drosophila melanogaster, C. elegans",cell;tissue,
+MSV000080712,Human,cell,"Acclaim C18 PepMap microprecolumn (300 μm id × 5 mm, 5 μm particle size, 100 Å pore size; Dionex)"
+MSV000080713,Homo sapiens,cell,purified
+MSV000080714,Homo sapiens,cell,"Ni-NTA beads (Qiagen), Neutravidin beads (Thermo)"
+MSV000080715,human,cell,"TiOx-based phosphopeptide enrichment, TiO2 beads based using aliphatic hydroxy-acid modified metal oxide chromatography"
+MSV000080717,Homo sapiens,cell,"phosphopeptide enrichment with IMAC, IMAC"
+MSV000080719,human,tissue,
+MSV000080723,Homo sapiens,cell,"immunoprecipitation, coimmunoprecipitation"
+MSV000080730,Homo sapiens,cell,
+MSV000080731,Human,cell,
+MSV000080735,Homo sapiens,cell,"phosphate ion pre-coordinated affinity materials, Ti4+-IMAC adsorbents, TiO2 adsorbents"
+MSV000080740,Human,other,immunoenrichment-SRM
+MSV000080741,human,cell,"Nickel affinity purification, Enrichment of diGly-Lys containing peptides with anti-KεGG"
+MSV000080742,Homo sapiens,cell;tissue,
+MSV000080743,E. coli,cell,"Ni-sepharose IMAC gravity flow column, HiTrap SP HP column"
+MSV000080744,human,cell,"Multiplexed Inhibitor Bead (MIB) assay, modified MIB assay"
+MSV000080745,human,cell,
+MSV000080746,Homo sapiens,cell,"immunoprecipitated, affinity chromatography"
+MSV000080747,Homo sapiens,cell,"centrifugation onto a 60% sucrose cushion, centrifugation through a discontinuous (70%, 50% and 40%) sucrose gradient"
+MSV000080749,human,other,immunoprecipitation
+MSV000080750,Homo sapiens,cell,"nickel affinity purification, His-affinity purification"
+MSV000080753,Homo sapiens,tissue,"chemo-enzymatically enriched, Click-iT enzymatic labeling, Immunoprecipitation of TAMRA-labeled O-GlcNAc proteins"
+MSV000080754,"Homo sapiens, Escherichia coli",cell,polyclonal anti-TTR antibodies
+MSV000080755,"Homo sapiens, Bos taurus, Escherichia coli",cell,"Ni-NTA, Ni 2+ -nitrilotriacetate, anti-His antibody-linked beads, nickel-chelating affinity chromatography"
+MSV000080757,Human,cell;tissue,
+MSV000080758,Human,,
+MSV000080761,human,cell,
+MSV000080762,Homo sapiens,cell,TiO 2 beads
+MSV000080763,human,other,"solid-phase extraction, desalted and concentrated on Waters Sep-Pak reversed-phase C 18 cartridges"
+MSV000080764,Homo sapiens,cell,"GST pull-downs, affinity purified"
+MSV000080766,Homo sapiens,cell,immunoprecipitated
+MSV000080767,Homo sapiens,cell,"Immunoprecipitation of tyrosine-phosphorylated proteins, TiO2 enrichment"
+MSV000080769,human,cell,"size-exclusion filtration using Amicon 15-ml tubes with a 100-kDa cutoff, concentrated using Amicon 15-ml filters with a 10-kDa cutoff, STAGE-TIP method using a C18 resin disk (3 M Empore)"
+MSV000080770,Homo sapiens,cell,
+MSV000080771,Homo sapiens,cell,
+MSV000080772,"Homo sapiens, Mus musculus",cell,"quantitative SILAC (stable isotope labeling of amino acids in cell culture) co-immunoprecipitation (Co-IP), NOX4 qCo-IP"
+MSV000080773,Human,cell,TiO2 beads
+MSV000080774,Homo sapiens,cell,reversed-phase (RP) C18 Sep-Pak cartridges
+MSV000080775,Homo sapiens,cell,"TiO 2 enrichment, TiO 2 affinity chromatography"
+MSV000080776,human,tissue,Phosphopeptide enrichment
+MSV000080778,human,cell,immune affinity chromatography
+MSV000080779,Triticum aestivum,,"antibody pull-down, pull-down with hmAbs"
+MSV000080780,Homo sapiens,cell,COmbined FRActional DIagonal Chromatography (COFRADIC)
+MSV000080781,Homo sapiens,cell,immunoprecipitation of phosphotyrosine-containing peptides using the pY1000 antibody
+MSV000080782,Homo sapiens,cell,"NeutrAvidin agarose resin, NeutrAvidin beads"
+MSV000080783,Homo sapiens,cell,
+MSV000080786,"Homo sapiens, Mus musculus",tissue,
+MSV000080787,Homo sapiens,cell,"CD14+, CD4+, CD8+, and CD19+ cells were extracted using corresponding conjugated dynabeads, CD56+ was extracted using CD56 primary antibodies, and Goat-anti-mouse dynabeads"
+MSV000080790,Homo sapiens,cell,"Virotrap, MyOne Streptavidin T1 beads pre-loaded with 10 μl ANTI-FLAG BioM2-Biotin antibody"
+MSV000080791,Homo sapiens,cell,
+MSV000080793,human,cell,Ni-NTA agarose beads (Qiagen)
+MSV000080794,Homo sapiens,cell,differential centrifugation protocol
+MSV000080795,Homo sapiens,cell,TiO2 spheres
+MSV000080796,Homo sapiens,tissue,stage tip
+MSV000080797,"Homo sapiens, Mus musculus",cell,10 kDa molecular mass cut-off filters
+MSV000080798,human,tissue,
+MSV000080801,Homo sapiens,cell,
+MSV000080803,"Mus musculus, Homo sapiens",cell;tissue,"immunoprecipitation, STAGE-Tip method"
+MSV000080810,Human,cell,"high-throughput DNA pull-down, DNA pulldowns"
+MSV000080812,human,cell,"Ni-NTA purification, Ni-NTA beads (Qiagen)"
+MSV000080813,Homo sapiens,cell;tissue,
+MSV000080814,human,cell;tissue,
+MSV000080815,Homo sapiens,cell,in vitro reconstituted transport system
+MSV000080816,Homo sapiens,cell,subcellular protein fractionation
+MSV000080825,Homo sapiens,tissue,
+MSV000080826,Homo sapiens,cell;tissue,
+MSV000080827,Homo Sapiens,cell,
+MSV000080828,Homo sapiens,cell,
+MSV000080829,Homo sapiens,cell,"strong cation exchange solid-phase extraction (Phenomenex Strata-X-C, Phenomenex, Torrance, CA, USA)"
+MSV000080831,"mouse, human",cell,"click reaction, Click-iT protein enrichment-kit"
+MSV000080833,Homo sapiens,tissue,
+MSV000080834,"Homo sapiens, Rattus norvegicus",cell,"TiO2-based phosphopeptide enrichment, titansphere chromatography, immunoprecipitated"
+MSV000080835,Homo sapiens,cell,isolation of microparticles
+MSV000080836,Homo sapiens,cell,PTMScan Mono-Methyl Arginine Motif [mme-RG] Immunoaffinity Beads
+MSV000080838,human,other,
+MSV000080839,Homo sapiens,cell,"Fe-IMAC column enrichment, Kinobead pull downs"
+MSV000080841,human,cell,
+MSV000080842,human,cell,"agarose-conjugated α-FLAG M2 antibody affinity matrix, di-glycine-lysine antibody resin, TiO2 spheres"
+MSV000080843,human,cell,immunoaffinity purified using the W6/32 mAb bound to Amino-Link beads
+MSV000080844,"Homo sapiens, Mus musculus",cell,
+MSV000080846,human,tissue,
+MSV000080848,Homo sapiens,tissue,
+MSV000080849,Homo sapiens,cell,
+MSV000080851,Homo sapiens,cell,"Ni-NTA purification, nickel-nitrilotriacetic acid-agarose beads (Ni-NTA)"
+MSV000080854,Homo sapiens,cell,
+MSV000080856,"Homo sapiens, Rickettsia conorii",cell,"biotinylated cross-linking enrichment protocol, streptavidin magnetic beads"
+MSV000080857,Homo sapiens,other,sequential ultracentrifugation
+MSV000080858,Homo sapiens,cell,
+MSV000080859,human,cell,immunoprecipitated
+MSV000080860,Homo sapiens,cell,immunoprecipitation
+MSV000080862,Homo sapiens,other,
+MSV000080863,Homo sapiens,tissue,
+MSV000080864,human,cell,"IMAC, TiO 2, immunoprecipitation"
+MSV000080865,Homo sapiens,cell,TiO2 beads
+MSV000080866,Homo sapiens,cell,"Selective biotinylation of reversibly oxidized thiol proteins, Aǿinity enrichment of biotinylated proteins, NeutrAvidin resin"
+MSV000080867,"Homo sapiens, Mus musculus",cell;tissue,chloroform/methanol precipitation
+MSV000080873,Homo sapiens,cell,"immunoprecipitation of ubiquitinated peptides using the PTMScan Ubiquitin Remnant Motif Kit, TiO2 (GL Sciences, Torrance, CA) enrichment of phosphorylated peptides"
+MSV000080874,Homo sapiens,cell,
+MSV000080878,Homo sapiens,cell,crosslinked anti-GFP antibody beads
+MSV000080880,Homo sapiens,other,solid-phase extracted using Sep-pak C18 pre-packed columns
+MSV000081649,Human,tissue,"ProteoMiner, ProteoMiner Protein Enrichment Kits"
