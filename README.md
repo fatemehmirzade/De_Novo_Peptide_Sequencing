@@ -18,13 +18,17 @@ all results cover 216 public human proteomics datasets.
 
 | Folder | Content |
 |--------|---------|
-| `codes/` | main pipeline scripts (steps 1 to 13 below) |
+| `codes/` | main pipeline scripts (steps 1 to 22 below) |
 | `text_mining_pipeline/` | metadata extraction from the papers |
 | `papers_text/` | text of the papers used as input for text mining |
 | `text_mining_results/` | extracted metadata per dataset |
 | `human_match/` | BLAST hits against the human proteome, per dataset |
 | `filtered_tsv(No_Human)/` | peptides left after removing the human ones |
 | `unipept_results/` | taxonomic assignments |
+| `labelled_results/` | all datasets with a label per peptide (output of step 17) |
+| `match_results/` | peptides mapped to the proteins of the label's proteome (step 18) |
+| `proteomes/` | UniProt proteomes downloaded by step 18 (not in the repo) |
+| `figures/` | combined figures and the single figures they are made from |
 | `terminus/` | N- and C-terminal residue analysis |
 | `contaminant_library/` | modular contaminant FASTA library built from proteins found in our study |
 
@@ -56,11 +60,27 @@ run the scripts in this order -> each script has its input and output paths as c
 
 11. **[tsv_to_fasta.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/tsv_to_fasta.py)** converts a sequence TSV to FASTA.
 
-12. **[terminus_plot.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/terminus_plot.py)** plots the first and last residue of all peptides, as a quality check (Supplementary Figure S1) -> in the paper, K and R make up 91.72% of the C termini, as expected for trypsin.
+12. **[run_blast.sh](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/run_blast.sh)** BLAST of the step 10 FASTA files against the human proteome (`blastp-short`, 100% query coverage, at least 90% identity) -> `mask_database.sh` builds the BLAST database from the human proteome with I and L merged, `mask_queries.py` merges I and L in the query FASTAs, `blast_foreign_peptides.slurm` is the slurm version (edit the account name). Output: `Human_match/<MSV ID>_human_matches.txt`.
 
-13. **[filter_homo_by_sequences.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/filter_homo_by_sequences.py)** remove the peptides that matched a human protein, leaving the foreign peptides & it needs `Human_match/<MSV ID>_human_matches.txt` which comes from a BLAST run of the step 9 FASTA files against human proteome (`blastp-short`, 100% query coverage, at least 90% identity).
+13. **[terminus_plot.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/terminus_plot.py)** plots the first and last residue of all peptides, as a quality check (Supplementary Figure S1) -> in the paper, K and R make up 91.72% of the C termini, as expected for trypsin.
 
-14. **[Unipept_taxon.sh](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/Unipept_taxon.sh)** slurm script running `unipept pept2lca --equate --all` on each dataset -> it give the lowest common ancestor, its rank and the full lineage for every peptide
+14. **[filter_homo_by_sequences.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/filter_homo_by_sequences.py)** remove the peptides that matched a human protein, leaving the foreign peptides & it needs `Human_match/<MSV ID>_human_matches.txt` which comes from a BLAST run of the step 9 FASTA files against human proteome (`blastp-short`, 100% query coverage, at least 90% identity).
+
+15. **[Unipept_taxon.sh](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/Unipept_taxon.sh)** slurm script running `unipept pept2lca --equate --all` on each dataset -> it give the lowest common ancestor, its rank and the full lineage for every peptide
+
+16. **[label_peptides.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/label_peptides.py)** combine the Unipept output of all datasets and give every peptide a label (taxon or contaminant group), with I and L treated as equal -> output `all_datasets_labelled.csv`.
+
+17. **[map_peptides.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/map_peptides.py)** map the peptides of one label to the proteins of the given proteomes -> output `<label>_custom_match.csv`. `run_match_all.py` runs every label of `proteomes.tsv`.
+
+18. **[plot_taxonomy_heatmap.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/plot_taxonomy_heatmap.py)** taxonomy figures: waffle and clustered heatmap of the percentage of unique peptides per dataset. Related: `plot_taxa_waffle.py` (waffle) and `sankey_per_dataset.py` (helper of the sankey figure). `pubstyle.py` holds the shared figure style (colour-blind-safe palette, fonts, export).
+
+19. **[peptide_dotplots_batch.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/peptide_dotplots_batch.py)** dot plots (protein x dataset, dot size = number of peptides) for every label. `single_protein_barplot.py` and `carnivora_cat_dog_barplot.py` draw the bar plots of single proteins (protein A, streptavidin, lysyl endopeptidase, cat versus dog).
+
+20. **[fig_waffle_heatmap.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/fig_waffle_heatmap.py)** combined figures: `fig_waffle_heatmap.py`, `fig_dotplots_barplots.py`, `fig_lysc_carnivora_dotplots.py`, `fig_sankeys.py` and `fig_heatmap_supplementary.py`. They are in `Figures/` together with the single figures they are made from.
+
+21. **[candidate_proteins.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/candidate_proteins.py)** list the candidate contaminant proteins (at least 3 peptides in at least 2 datasets) per label -> these are curated by hand into one csv per contaminant group.
+
+22. **[fetch_uniprot_fasta.py](https://github.com/fatemehmirzade/De_Novo_Peptide_Sequencing/blob/main/Codes/fetch_uniprot_fasta.py)** download the FASTA of every protein in a curated csv (Swiss-Prot preferred), `run_fetch_uniprot_fasta_batch.py` runs it for all csv files. `build_optimal_library.py` merges the groups into the final library and `label_fasta.py` writes the `Cont_` headers with the `CONTAM_CAT=` and `CONTAM_REASON=` tags.
 
 ## text mining (Text_mining_pipeline/)
 
@@ -119,4 +139,5 @@ Casanovo output for the 39,413,436 unidentified medoid spectra, plus supplementa
 - Casanovo 5.1.2 with the `casanovo_v5_0_0.ckpt` model and a GPU
 - unipept CLI (needs Node.js)
 - BLAST+ for the human filtering step
+- steps 16 to 22: python packages in `Codes/requirements.txt` (`pandas`, `numpy`, `matplotlib`, `scipy`, `plotly`, `requests` and others), internet access for UniProt
 - docETL and API key for the text mining pipeline

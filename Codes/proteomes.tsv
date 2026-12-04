@@ -1,0 +1,15 @@
+label	proteomes	species	file_stem
+Artiodactyla	UP000009136	Bos taurus	Artiodactyla
+Rodentia	UP000000589	Mus musculus	Rodentia
+Lagomorpha	UP000001811	Oryctolagus cuniculus	Lagomorpha
+Staphylococcus	UP000001939	Staphylococcus aureus	Staphylococcus
+Streptomyces	UP001519310	Streptomyces avidinii	Streptomyces
+Pseudomonas	UP000000653	Pseudomonas aeruginosa	Pseudomonas
+Carnivora	UP000823872 UP000805418	Felis silvestris catus; Canis lupus familiaris	Carnivora
+Mesomycoplasma	UP000008738	Mesomycoplasma hyorhinis	Mesomycoplasma
+Yeast	UP000002311	Saccharomyces cerevisiae	Yeast
+Galliformes		(proteome ID not provided yet)	Galliformes
+Poaceae		(proteome ID not provided yet)	Poaceae
+Primates		(proteome ID not provided yet)	Primates
+Serratia		(proteome ID not provided yet)	Serratia
+Streptococcus		(proteome ID not provided yet)	Streptococcus
